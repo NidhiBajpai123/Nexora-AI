@@ -1,7 +1,5 @@
 
-# ==============================
-# Environment variables & secrets
-# ==============================
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
@@ -10,9 +8,7 @@
 secrets/
 credentials/
 
-# ==============================
 # Python
-# ==============================
 __pycache__/
 *.py[cod]
 *.pyd
@@ -23,29 +19,21 @@ __pycache__/
 .ruff_cache/
 .coverage
 htmlcov/
-
-# Python virtual environments
 .venv/
 venv/
 env/
 
-# ==============================
-# Node.js / React / Vite
-# ==============================
+# Node.js and frontend
 node_modules/
 dist/
 build/
 .vite/
 *.tsbuildinfo
 
-# ==============================
 # Jupyter
-# ==============================
 .ipynb_checkpoints/
 
-# ==============================
-# Data & Machine Learning
-# ==============================
+# Datasets
 data/raw/*
 data/processed/*
 data/external/*
@@ -55,6 +43,7 @@ data/synthetic/*
 !data/external/.gitkeep
 !data/synthetic/.gitkeep
 
+# Machine learning models
 models/
 *.pkl
 *.joblib
@@ -63,29 +52,19 @@ models/
 *.pth
 *.onnx
 
-# ==============================
-# IDE & Operating System
-# ==============================
+# IDE and operating system
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# ==============================
-# Logs
-# ==============================
+# Logs and tests
 *.log
 logs/
-
-# ==============================
-# Testing
-# ==============================
 coverage/
 playwright-report/
 test-results/
 
-# ==============================
 # Docker
-# ==============================
 *.pid
