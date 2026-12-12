@@ -55,7 +55,7 @@ temp/
 tmp/
 
 # Machine learning models
-models/
+/models/
 *.pkl
 *.joblib
 *.h5
