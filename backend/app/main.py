@@ -7,6 +7,7 @@ from backend.app.api.v1.health import router as health_router
 from backend.app.api.v1.analysis import router as analysis_router
 from backend.app.api.v1.auth import router as auth_router
 from backend.app.api.v1.projects import router as projects_router
+from backend.app.api.v1.datasets import router as datasets_router
 
 from backend.app.core.config import settings
 from backend.app.core.exceptions import (
@@ -63,7 +64,11 @@ app.include_router(
     prefix=settings.api_v1_prefix,
     tags=["Projects"],
 )
-
+app.include_router(
+    datasets_router,
+    prefix=settings.api_v1_prefix,
+    tags=["Datasets"],
+)
 
 @app.get("/")
 async def root():
